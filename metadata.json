@@ -1,0 +1,6 @@
+{
+  "name": "Zomato",
+  "description": "Zomato-style food delivery app with restaurant discovery, rich menus, cart management, promo discounts, live tracking, and Firebase authentication & persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
